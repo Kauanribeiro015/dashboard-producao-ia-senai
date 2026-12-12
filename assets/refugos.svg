@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="346" viewBox="0 0 1000 346" role="img" aria-labelledby="title desc">
+  <title id="title">Taxa de refugo por setor</title>
+  <desc id="desc">De 1 a 4 de abril de 2026, a taxa de refugo foi de 4,40% em Plásticos, 3,20% em Usinagem e 1,05% em Corte. A taxa global foi de 3,01%. Dados fictícios.</desc>
+  <rect width="1000" height="346" rx="18" fill="#f1f6fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#102d46">
+    <text x="38" y="52" font-size="32" font-weight="bold">Taxa de refugo por setor</text>
+    <text x="38" y="86" font-size="22" fill="#435f77">Dados fictícios de 1 a 4 de abril de 2026</text>
+    <g font-size="27">
+      <text x="38" y="157">Plásticos</text>
+      <text x="38" y="224">Usinagem</text>
+      <text x="38" y="291">Corte</text>
+    </g>
+    <!-- Escala de 0 a 5%. Cada ponto percentual ocupa 126 unidades. -->
+    <g fill="#dce7f3">
+      <rect x="207" y="127" width="630" height="37" rx="5"/>
+      <rect x="207" y="194" width="630" height="37" rx="5"/>
+      <rect x="207" y="261" width="630" height="37" rx="5"/>
+    </g>
+    <rect x="207" y="127" width="553.99" height="37" rx="5" fill="#008479"/>
+    <rect x="207" y="194" width="402.73" height="37" rx="5" fill="#3f70a6"/>
+    <rect x="207" y="261" width="132.26" height="37" rx="5" fill="#3f70a6"/>
+    <path d="M586.16 109V312" stroke="#0e253d" stroke-width="3" stroke-dasharray="6 5"/>
+    <text x="586" y="86" font-size="22" text-anchor="middle" font-weight="bold">Geral · 3,01%</text>
+    <g font-weight="bold" font-size="28" text-anchor="end">
+      <text x="958" y="157">4,40%</text>
+      <text x="958" y="224">3,20%</text>
+      <text x="958" y="291">1,05%</text>
+    </g>
+  </g>
+</svg>
